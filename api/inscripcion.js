@@ -103,6 +103,50 @@ const TIPOS = {
     cierre: 'Gracias por sumarte.',
   },
 
+  // Magazine — colaboraciones
+  'magazine-periodista': {
+    nombre: 'Magazine · Periodista',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar como periodista en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+  'magazine-fotografo': {
+    nombre: 'Magazine · Fotógrafo',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar como fotógrafo en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+  'magazine-camarografo': {
+    nombre: 'Magazine · Camarógrafo',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar como camarógrafo en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+  'magazine-editor': {
+    nombre: 'Magazine · Editor',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar como editor en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+  'magazine-creador': {
+    nombre: 'Magazine · Creador de contenido',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar como creador de contenido en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+  'magazine-otro': {
+    nombre: 'Magazine · Otra colaboración',
+    esEvento: false,
+    emailSubject: 'Recibimos tu propuesta — ODTREK Magazine',
+    mensaje: 'Recibimos tu propuesta para colaborar en ODTREK Magazine. Te contactaremos para conversar sobre el proyecto.',
+    cierre: 'Gracias por sumarte.',
+  },
+
   // Newsletter general
   'newsletter': {
     nombre: 'Newsletter ODTREK',
