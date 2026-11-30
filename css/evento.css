@@ -22,8 +22,8 @@
 .page-hero-bg::after {
   content: ""; position: absolute; inset: 0;
   background:
-    linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.3) 40%, rgba(0,0,0,.9) 100%),
-    linear-gradient(90deg, rgba(14,15,12,.75) 0%, transparent 60%);
+    linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.15) 40%, rgba(0,0,0,.75) 100%),
+    linear-gradient(90deg, rgba(14,15,12,.5) 0%, transparent 60%);
 }
 .page-hero-content {
   position: relative; z-index: 2;
@@ -49,6 +49,9 @@
   font-size: .85rem; letter-spacing: 1.5px;
   text-transform: uppercase; font-weight: 600;
   color: rgba(255,255,255,.75);
+}
+.page-hero.hero-clean .page-hero-bg::after {
+  display: none;
 }
 .page-hero-meta i { color: var(--primary-glow); margin-right: 8px; }
 
