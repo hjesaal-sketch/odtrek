@@ -62,7 +62,7 @@
         <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
           <i class="fa-solid fa-moon"></i>
         </button>
-        <a href="#inscripcion" class="btn-cta">Avísame</a>
+        <a href="https://forms.gle/f9Zo37x1HpCmPqWa7" class="btn-cta" target="_blank" rel="noopener">Inscríbete</a>
         <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -157,8 +157,8 @@
           <li><strong>Staff</strong><span>Certificado</span></li>
           <li><strong>Pago</strong><span>50% al reservar, 50% antes</span></li>
         </ul>
-        <a href="#inscripcion" class="sidebar-cta">
-          <i class="fa-solid fa-bell"></i> Avísame
+        <a href="https://forms.gle/f9Zo37x1HpCmPqWa7" class="sidebar-cta" target="_blank" rel="noopener">
+          <i class="fa-solid fa-pen-to-square"></i> Inscríbete ahora
         </a>
       </aside>
     </div>
@@ -198,74 +198,37 @@
   <section class="inscripcion" id="inscripcion">
     <div class="container insc-grid">
       <div>
-        <span class="kicker">Avísame</span>
-        <h2 class="section-title">Sé el primero en <em>enterarte</em></h2>
-        <p class="lead">Déjanos tus datos y te avisamos cuando abramos las inscripciones del EcoCamp Jr.</p>
+        <span class="kicker">Inscripción</span>
+        <h2 class="section-title">Reserva el cupo de tu <em>pequeño</em></h2>
+        <p class="lead">Completa el formulario de inscripción de EcoCamp Jr. Cupos limitados (máximo 29 niños).</p>
         <ul class="insc-benefits">
-          <li><i class="fa-solid fa-circle-check"></i><span>Primicia sobre fechas</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>Preventas exclusivas para suscriptores</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>Información detallada del campamento</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>Invitaciones a eventos de la comunidad</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Inscripción oficial con datos del niño y tutor</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Información médica, alergias y autorizaciones</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>50% al reservar · 50% antes del campamento</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Confirmación y seguimiento por el equipo</span></li>
         </ul>
+        <p style="margin-top:1.25rem">
+          <a href="https://forms.gle/f9Zo37x1HpCmPqWa7" class="btn-cta" target="_blank" rel="noopener" style="display:inline-flex">
+            <i class="fa-solid fa-pen-to-square" style="margin-right:.5rem"></i> Abrir formulario de inscripción
+          </a>
+        </p>
+        <p class="lead" style="margin-top:1rem;font-size:.95rem;opacity:.85">
+          También puedes completar el formulario aquí mismo ↓
+        </p>
       </div>
 
-      <div class="form-card">
-        <h3>Avísame del regreso</h3>
-        <p>Déjanos tus datos y te avisamos primero.</p>
-        <form id="inscForm" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="nombre">Nombre</label>
-              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
-              <span class="err">Ingresa tu nombre</span>
-            </div>
-            <div class="field">
-              <label for="apellido">Apellido</label>
-              <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
-              <span class="err">Ingresa tu apellido</span>
-            </div>
-          </div>
-          <div class="field">
-            <label for="email">Correo electrónico</label>
-            <input type="email" id="email" name="email" required placeholder="tu@email.com">
-            <span class="err">Ingresa un correo válido</span>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="telefono">Teléfono (opcional)</label>
-              <input type="tel" id="telefono" name="telefono" placeholder="+58 000 0000000">
-              <span class="err">Ingresa un teléfono válido</span>
-            </div>
-            <div class="field">
-              <label for="edad">Edad</label>
-              <input type="number" id="edad" name="edad" min="14" max="99" required placeholder="18">
-              <span class="err">Debes tener al menos 14 años</span>
-            </div>
-          </div>
-          <div class="field">
-            <label for="evento">Me interesa</label>
-            <select id="evento" name="evento" required>
-              <option value="">Selecciona una opción</option>
-              <option value="kids-ecocamp">EcoCamp Jr.</option>
-              <option value="kids-ttk">Todo Terreno Kids</option>
-              <option value="kids-todos">Ambos</option>
-            </select>
-            <span class="err">Selecciona una opción</span>
-          </div>
-
-          <label class="form-check">
-            <input type="checkbox" id="terminos" required>
-            <span>Acepto los términos y condiciones y el tratamiento de mis datos.</span>
-          </label>
-
-          <button type="submit" class="btn-submit" id="submitBtn">
-            <span class="btn-text">Avísame del regreso</span>
-          </button>
-
-          <div class="form-success" id="formSuccess">
-            <i class="fa-solid fa-circle-check"></i> ¡Listo! Te avisamos primero.
-          </div>
-        </form>
+      <div class="form-card" style="padding:0;overflow:hidden;min-height:720px">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSfB_9VR5dBgCijdfnPSn-c2xzS8rUR9nhq31k-IyISF4UHZ3Q/viewform?embedded=true"
+          width="100%"
+          height="2200"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0"
+          title="Formulario de inscripción EcoCamp Jr."
+          style="border:0;display:block;min-height:720px">
+          Cargando formulario…
+        </iframe>
       </div>
     </div>
   </section>
